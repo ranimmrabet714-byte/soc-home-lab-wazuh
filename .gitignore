@@ -1,0 +1,6 @@
+*.iso
+*.vdi
+*.tar
+*.pem
+*.key
+passwords*.txt
